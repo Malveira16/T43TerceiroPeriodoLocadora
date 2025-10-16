@@ -1,0 +1,18 @@
+# Ignorar arquivos de build e dependências
+/bin/
+/target/
+/out/
+
+# Ignorar configurações locais
+*.class
+*.log
+*.tmp
+
+# Ignorar IDEs
+/.idea/
+/.vscode/
+/*.iml
+
+# Ignorar arquivos do sistema
+.DS_Store
+Thumbs.db
